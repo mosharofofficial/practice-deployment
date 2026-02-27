@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    {% block head %} {% endblock head %} {% block title %}
+    <title>Document</title>
+    {% endblock title %} {% block css %} {% endblock css %}
+  </head>
+  <body class="bg-slate-100 text-slate-900">
+    <header class="bg-white shadow">
+      <div class="mx-auto max-w-4xl px-4 py-4">
+        <a href="{% url 'task-list' %}" class="text-xl font-semibold">Task CRUD App</a>
+      </div>
+    </header>
+    <main class="mx-auto max-w-4xl px-4 py-6">
+      {% block body %} {% endblock body %}
+    </main>
+  </body>
+</html>
